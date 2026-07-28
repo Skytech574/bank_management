@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+
+    <div class="row">
+
+        <div class="col-md-6 col-md-offset-3">
+
+            <div class="panel panel-warning">
+
+                <div class="panel-heading text-center">
+                    <h3>Withdraw</h3>
+                </div>
+
+                <div class="panel-body">
+
+                    <div class="form-group">
+
+                        <label>Amount</label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            ng-model="amount"
+                            placeholder="Enter Amount">
+
+                    </div>
+
+                    <br>
+
+                    <div class="text-center">
+
+                        <button
+                            class="btn btn-warning btn-lg"
+                            ng-click="withdrawl()">
+
+                            Withdraw
+
+                        </button>
+
+                    </div>
+
+                    <br>
+
+                    <div
+                        class="alert alert-info"
+                        ng-if="message">
+
+                        {{message}}
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>

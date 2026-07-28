@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+
+    <div class="row">
+
+        <div class="col-md-12">
+
+            <h3 class="text-center">Customers</h3>
+
+            <br>
+
+            <div class="form-group">
+
+                <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Search Customer..."
+                    ng-model="searchCustomer">
+
+            </div>
+
+            <br>
+
+            <table class="table table-bordered table-striped table-hover">
+
+                <thead>
+
+                    <tr>
+
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Post Code</th>
+                        <th>Customer ID</th>
+                        <th width="120">Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr ng-repeat="cust in Customers | filter:searchCustomer">
+
+                        <td>{{cust.fName}}</td>
+
+                        <td>{{cust.lName}}</td>
+
+                        <td>{{cust.postCd}}</td>
+
+                        <td>{{cust.id}}</td>
+
+                        <td>
+
+                            <button
+                                type="button"
+                                class="btn btn-danger btn-sm"
+                                ng-click="deleteCust(cust)">
+
+                                Delete
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr ng-if="Customers.length==0">
+
+                        <td colspan="5" class="text-center">
+
+                            No Customers Found
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>

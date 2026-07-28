@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="container">
+
+    <div class="row">
+        <div class="col-md-12 text-center">
+
+            <h2>Bank Manager</h2>
+
+            <br>
+
+            <button
+                type="button"
+                class="btn btn-primary btn-lg"
+                ng-click="addCust()">
+                Add Customer
+            </button>
+
+            &nbsp;&nbsp;
+
+            <button
+                type="button"
+                class="btn btn-warning btn-lg"
+                ng-click="openAccount()">
+                Open Account
+            </button>
+
+            &nbsp;&nbsp;
+
+            <button
+                type="button"
+                class="btn btn-info btn-lg"
+                ng-click="showCust()">
+                Customers
+            </button>
+
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="row">
+        <div class="col-md-12">
+
+            <!-- Child pages -->
+            <div ui-view></div>
+
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
